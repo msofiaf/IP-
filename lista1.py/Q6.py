@@ -1,7 +1,7 @@
 login = str(input())
 senha = str(input())
 print("Byte irá julgar a sua senha.")
-if len(senha) < 8 or senha.isnumeric() or senha.lower() == senha and senha.upper() == senha or " " in senha: #.isnumeric= verifica se é tudo número; lower= transforma em minusculo; upper= transforma minusculo para maiusculo
+if len(senha) < 8 or senha.isnumeric() or " " in senha: #.isnumeric= verifica se é tudo número; lower= transforma em minusculo; upper= transforma minusculo para maiusculo
     print("Essa senha nem chega perto do que eu aceito. Tente de novo.")
 else:
     print("Vamos fazer a contagem dos pontos.")
